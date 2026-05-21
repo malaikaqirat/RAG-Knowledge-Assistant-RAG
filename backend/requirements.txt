@@ -1,0 +1,35 @@
+# Core RAG dependencies
+langchain==0.2.16; python_version < "3.13"
+langchain-community==0.2.16; python_version < "3.13"
+langchain-text-splitters==0.2.0; python_version < "3.13"
+langchain==0.3.27; python_version >= "3.13"
+langchain-community==0.3.27; python_version >= "3.13"
+langchain-text-splitters==0.3.11; python_version >= "3.13"
+
+# Vector database (simple numpy-based, no external dependencies)
+# Using custom vector_store.py with numpy
+
+# Document processing
+pdfplumber==0.10.3
+python-multipart==0.0.9
+
+# Embeddings via HuggingFace Inference API (no local models = no memory issues)
+requests==2.31.0
+numpy==1.24.3; python_version < "3.12"
+numpy>=2,<3; python_version >= "3.13"
+numpy>=1.26,<2; python_version >= "3.12" and python_version < "3.13"
+
+# Web framework
+fastapi==0.109.0
+uvicorn==0.27.0
+
+# LLM API (OpenRouter)
+openai==1.3.0
+
+# Additional utilities
+requests==2.31.0
+python-dotenv==1.0.1
+
+# Development dependencies
+pytest==7.4.3
+black==23.11.0
